@@ -9,6 +9,7 @@ Las recetas más completas y satisfactorias. Desde arroces y pastas hasta carnes
 - 🍖 [Costillas BBQ](costillas-bbq.md)
 - 🍝 [Pasta Boloñesa](bolonesa.md)
 - 🍝 [Pasta Carbonara](carbonara.md)
+- 🍝 [Macarrones con chorizo](macarrones-con-chorizo.md)
 - 🌶️ [Pollo al curry](curry-pollo.md)
 - 🥘 [Paella](paella.md)
 - 🍗 [Pollo al horno](pollo-al-horno.md)
