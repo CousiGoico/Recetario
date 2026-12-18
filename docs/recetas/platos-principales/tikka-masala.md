@@ -11,7 +11,6 @@ tags:
 time: 60 min
 servings: 4
 difficulty: medio
-image: ../../assets/images/recetas/principales/tikka-masala.svg
 ---
 
 # 🍗 Pollo Tikka Masala

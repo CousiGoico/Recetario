@@ -19,5 +19,8 @@ Las recetas más completas y satisfactorias. Desde arroces y pastas hasta carnes
 ### 🥘 [Guarniciones](guarniciones/README.md)
 Acompañamientos y platos de apoyo. Ideales para complementar tus platos principales o servir como plato secundario.
 
+### 🥣 [Salsas](salsas/README.md)
+Salsas clásicas y versátiles para pasta, ensaladas, carnes y verduras.
+
 ### 🍰 [Postres](postres/README.md)
 Dulces y sabrosas opciones para terminar tus comidas. Desde postres clásicos hasta alternativas modernas.

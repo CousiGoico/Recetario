@@ -12,7 +12,6 @@ tags:
 time: 45 min
 servings: 4
 difficulty: medio
-image: ../../assets/images/recetas/principales/arroz-con-gambas-y-chirlas.svg
 ---
 
 # 🍚 Arroz con gambas y chirlas

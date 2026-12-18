@@ -11,7 +11,6 @@ tags:
 time: 50 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/curry-pollo.svg
 ---
 
 # 🍗 Pollo al curry

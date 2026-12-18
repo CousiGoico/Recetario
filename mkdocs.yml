@@ -4,12 +4,25 @@ site_url: https://cousigoico.github.io/Recetario/
 repo_name: CousiGoico/Recetario
 repo_url: https://github.com/CousiGoico/Recetario
 
+nav:
+  - Recetario personal: index.md
+  - Recetas:
+    - Recetas: recetas/README.md
+    - Aperitivos y Entrantes: recetas/aperitivos-y-entrantes/README.md
+    - Ensaladas y Verduras: recetas/ensaladas-y-verduras/README.md
+    - Sopas, Cremas y Caldos: recetas/sopas-cremas-y-caldos/README.md
+    - Platos Principales: recetas/platos-principales/README.md
+    - Guarniciones: recetas/guarniciones/README.md
+    - Salsas: recetas/salsas/README.md
+    - Postres: recetas/postres/README.md
+
 plugins:
   - search
   - awesome-pages
 
 theme:
   name: material
+  favicon: assets/favicon.svg
   features:
     - navigation.tabs
     - navigation.sections
@@ -18,14 +31,14 @@ theme:
     - search.share
   palette:
     - scheme: default
-      primary: deep orange
-      accent: amber
+      primary: green
+      accent: light green
       toggle:
         icon: material/brightness-7
         name: Cambiar a modo oscuro
     - scheme: slate
-      primary: deep orange
-      accent: amber
+      primary: green
+      accent: light green
       toggle:
         icon: material/brightness-4
         name: Cambiar a modo claro

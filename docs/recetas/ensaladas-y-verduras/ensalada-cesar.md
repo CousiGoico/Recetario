@@ -11,7 +11,6 @@ tags:
 time: 20 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/entradas/ensalada-cesar.svg
 ---
 
 # 🥗 Ensalada César

@@ -11,7 +11,6 @@ tags:
 time: 45 min
 servings: 2
 difficulty: medio
-image: ../../assets/images/recetas/principales/steven-kosner.svg
 ---
 
 # 🍔 Hamburguesa Steven Kosner

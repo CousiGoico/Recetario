@@ -11,7 +11,6 @@ tags:
 time: 35 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/entradas/tortilla-espanola.svg
 ---
 
 # 🥚 Tortilla española

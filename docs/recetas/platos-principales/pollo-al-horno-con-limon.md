@@ -12,7 +12,6 @@ tags:
 time: 60 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/pollo-al-horno-con-limon.svg
 ---
 
 # 🍗 Pollo al horno con limón

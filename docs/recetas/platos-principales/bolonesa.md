@@ -11,7 +11,6 @@ tags:
 time: 90 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/bolonesa.svg
 ---
 
 # 🍝 Pasta a la boloñesa

@@ -10,7 +10,6 @@ tags:
 time: 20 minutos
 servings: 4
 difficulty: Muy fácil
-image: /assets/images/recetas/guarniciones/arroz-blanco.jpg
 ---
 
 # 🍚 Arroz blanco

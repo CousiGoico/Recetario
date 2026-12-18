@@ -10,7 +10,6 @@ tags:
 time: 25 minutos
 servings: 4
 difficulty: Muy fácil
-image: /assets/images/recetas/guarniciones/pure-de-patatas.jpg
 ---
 
 # 🥔 Puré de patatas

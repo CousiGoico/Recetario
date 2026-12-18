@@ -11,7 +11,6 @@ tags:
 time: 60 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/arroz-con-pollo.svg
 ---
 
 # 🍚 Arroz con pollo

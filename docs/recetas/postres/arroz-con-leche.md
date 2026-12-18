@@ -10,7 +10,6 @@ tags:
 time: 45 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/postres/arroz-con-leche.svg
 ---
 
 # 🍚 Arroz con leche

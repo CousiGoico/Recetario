@@ -9,6 +9,7 @@ Bienvenido a tu recetario personal. Aquí encontrarás más de 23 recetas organi
 - 🍲 [Sopas, Cremas y Caldos](recetas/sopas-cremas-y-caldos/README.md)
 - 🍽️ [Platos Principales](recetas/platos-principales/README.md)
 - 🥘 [Guarniciones](recetas/guarniciones/README.md)
+- 🥣 [Salsas](recetas/salsas/README.md)
 - 🍰 [Postres](recetas/postres/README.md)
 
 ## Cómo mantenerlo

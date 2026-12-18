@@ -11,7 +11,6 @@ tags:
 time: 15 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/entradas/gambas-al-ajillo.svg
 ---
 
 # 🦐 Gambas al ajillo

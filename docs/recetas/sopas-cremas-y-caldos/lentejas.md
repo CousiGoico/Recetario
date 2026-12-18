@@ -11,7 +11,6 @@ tags:
 time: 90 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/lentejas.svg
 ---
 
 # 🫘 Lentejas guisadas

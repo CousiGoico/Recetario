@@ -11,7 +11,6 @@ tags:
 time: 60 min
 servings: 6
 difficulty: medio
-image: ../../assets/images/recetas/principales/paella.svg
 ---
 
 # 🍚 Paella

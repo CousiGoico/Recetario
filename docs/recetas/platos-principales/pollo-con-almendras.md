@@ -11,7 +11,6 @@ tags:
 time: 40 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/pollo-con-almendras.svg
 ---
 
 # 🍗 Pollo con almendras

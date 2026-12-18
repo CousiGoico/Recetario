@@ -11,7 +11,6 @@ tags:
 time: 180 min
 servings: 6
 difficulty: fácil
-image: ../../assets/images/recetas/principales/cocido.svg
 ---
 
 # 🍲 Cocido

@@ -16,5 +16,6 @@ Las recetas más completas y satisfactorias. Desde arroces y pastas hasta carnes
 - 🍗 [Pollo al horno con limón](pollo-al-horno-con-limon.md)
 - 🍗 [Pollo con almendras](pollo-con-almendras.md)
 - 🐟 [Salmón](salmon.md)
+- 🐟 [Pez espada a la plancha](pez-espada-a-la-plancha.md)
 - 🍔 [Steven Kosner](steven-kosner.md)
 - 🍗 [Pollo Tikka Masala](tikka-masala.md)

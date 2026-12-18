@@ -11,7 +11,6 @@ tags:
 time: 20 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/carbonara.svg
 ---
 
 # 🍝 Pasta a la carbonara

@@ -11,7 +11,6 @@ tags:
 time: 45 min
 servings: 12
 difficulty: fácil
-image: ../../assets/images/recetas/postres/brownie.svg
 ---
 
 # 🍫 Brownies caseros

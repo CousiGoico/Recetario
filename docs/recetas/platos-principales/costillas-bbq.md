@@ -11,7 +11,6 @@ tags:
 time: 120 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/costillas-bbq.svg
 ---
 
 # 🍖 Costillas BBQ

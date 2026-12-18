@@ -8,7 +8,6 @@ tags:
 time: 30 min
 servings: 2
 difficulty: fácil
-image: ../../assets/images/recetas/plantilla.svg
 ---
 
 # 🍽️ Título de la receta
@@ -55,8 +54,7 @@ Añade observaciones o sugerencias útiles.
 
 ## 📚 Referencias
 
-- [Referencia 1](https://www.ejemplo.com)
-- [Referencia 2](https://www.ejemplo.com)
+- Añade aquí las referencias utilizadas.
 
 ## 🏷️ Tags
 

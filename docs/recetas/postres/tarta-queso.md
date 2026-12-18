@@ -10,7 +10,7 @@ tags:
 time: 50 min
 servings: 6
 difficulty: fácil
-image: ../../assets/images/recetas/postres/flan-casero.svg
+image: ../../assets/images/recetas/plantilla.svg
 ---
 
 # 🍰 Tarta de queso - La villa

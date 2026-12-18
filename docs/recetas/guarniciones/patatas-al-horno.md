@@ -10,7 +10,6 @@ tags:
 time: 35 minutos
 servings: 4
 difficulty: Fácil
-image: /assets/images/recetas/guarniciones/patatas-al-horno.jpg
 ---
 
 # 🍟 Patatas al horno

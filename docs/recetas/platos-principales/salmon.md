@@ -11,7 +11,6 @@ tags:
 time: 25 min
 servings: 4
 difficulty: fácil
-image: ../../assets/images/recetas/principales/salmon.svg
 ---
 
 # 🐟 Salmón a la mantequilla
