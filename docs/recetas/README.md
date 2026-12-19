@@ -16,11 +16,11 @@ Platos reconfortantes y nutritivos. Ideales para cualquier estación del año.
 ### 🍽️ [Platos Principales](platos-principales/README.md)
 Las recetas más completas y satisfactorias. Desde arroces y pastas hasta carnes y pescados, aquí encontrarás opciones para todos los gustos.
 
-### 🥘 [Guarniciones](guarniciones/README.md)
-Acompañamientos y platos de apoyo. Ideales para complementar tus platos principales o servir como plato secundario.
+### 🥘 [Salsas y Guarniciones](guarniciones/README.md)
+Acompañamientos y salsas clásicas para complementar pasta, ensaladas, carnes y verduras.
 
-### 🥣 [Salsas](salsas/README.md)
-Salsas clásicas y versátiles para pasta, ensaladas, carnes y verduras.
+- [Guarniciones](guarniciones/README.md)
+- [Salsas](salsas/README.md)
 
 ### 🍰 [Postres](postres/README.md)
 Dulces y sabrosas opciones para terminar tus comidas. Desde postres clásicos hasta alternativas modernas.
