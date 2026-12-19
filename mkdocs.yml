@@ -1,8 +1,6 @@
 site_name: Recetario personal
 site_description: Recetas caseras organizadas por categorías y fácilmente mantenibles.
 site_url: https://cousigoico.github.io/Recetario/
-repo_name: CousiGoico/Recetario
-repo_url: https://github.com/CousiGoico/Recetario
 
 nav:
   - Recetario personal: index.md
@@ -23,7 +21,8 @@ plugins:
 
 theme:
   name: material
-  favicon: assets/favicon.svg
+  logo: assets/chef-icon.png
+  favicon: assets/chef-icon.png
   features:
     - navigation.tabs
     - navigation.sections
