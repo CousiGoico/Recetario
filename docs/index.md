@@ -11,9 +11,7 @@ Bienvenido a tu recetario personal. Aquí encontrarás más de 23 recetas organi
 - 🥘 [Salsas y Guarniciones](recetas/guarniciones/README.md)
 - 🍰 [Postres](recetas/postres/README.md)
 
-## Cómo mantenerlo
+## Accesos rápidos
 
-- Crea una nueva receta como un archivo Markdown en la categoría correspondiente.
-- Usa la plantilla de receta para mantener un formato uniforme.
-- Añade imágenes solo si quieren acompañar la receta.
-- El sitio se encargará de mostrar y organizar el contenido automáticamente.
+- ⚡ [Recetas rápidas (≤ 30 min)](recetas/indices/rapidas.md)
+- 🥗 [Recetas por tipo de dieta](recetas/indices/dietas.md)

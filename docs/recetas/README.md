@@ -24,3 +24,8 @@ Acompañamientos y salsas clásicas para complementar pasta, ensaladas, carnes y
 
 ### 🍰 [Postres](postres/README.md)
 Dulces y sabrosas opciones para terminar tus comidas. Desde postres clásicos hasta alternativas modernas.
+
+## Accesos rápidos
+
+- ⚡ [Recetas rápidas (≤ 30 min)](indices/rapidas.md)
+- 🥗 [Recetas por tipo de dieta](indices/dietas.md)

@@ -5,15 +5,19 @@ site_url: https://cousigoico.github.io/Recetario/
 nav:
   - Recetario personal: index.md
   - Recetas:
-    - Recetas: recetas/README.md
-    - Aperitivos y Entrantes: recetas/aperitivos-y-entrantes/README.md
-    - Ensaladas y Verduras: recetas/ensaladas-y-verduras/README.md
-    - Sopas, Cremas y Caldos: recetas/sopas-cremas-y-caldos/README.md
-    - Platos Principales: recetas/platos-principales/README.md
-    - Salsas y Guarniciones:
-      - Guarniciones: recetas/guarniciones/README.md
-      - Salsas: recetas/salsas/README.md
-    - Postres: recetas/postres/README.md
+    - Inicio: recetas/README.md
+    - Por categoría:
+      - Aperitivos y Entrantes: recetas/aperitivos-y-entrantes/README.md
+      - Ensaladas y Verduras: recetas/ensaladas-y-verduras/README.md
+      - Sopas, Cremas y Caldos: recetas/sopas-cremas-y-caldos/README.md
+      - Platos Principales: recetas/platos-principales/README.md
+      - Salsas y Guarniciones:
+        - Guarniciones: recetas/guarniciones/README.md
+        - Salsas: recetas/salsas/README.md
+      - Postres: recetas/postres/README.md
+    - Por utilidad:
+      - Recetas rápidas (≤ 30 min): recetas/indices/rapidas.md
+      - Por tipo de dieta: recetas/indices/dietas.md
 
 plugins:
   - search
